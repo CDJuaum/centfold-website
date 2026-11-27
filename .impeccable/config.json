@@ -1,0 +1,56 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "geist",
+        "createdAt": "2026-11-27T23:48:53.618Z",
+        "reason": "Agent: Centfold design system README mandates Geist for everything"
+      },
+      {
+        "rule": "overused-font",
+        "value": "geist mono",
+        "createdAt": "2026-11-27T23:48:53.746Z",
+        "reason": "Agent: Centfold design system README mandates Geist Mono for eyebrows and figures"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "styles.css"
+        ],
+        "createdAt": "2026-11-27T23:48:53.876Z",
+        "reason": "Agent: 3px hue bar is the Centfold design system's Pocket component (components/bundle.css); count-row reuses it"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-27T23:48:53.995Z",
+        "reason": "Agent: brass shadow is the Centfold design system's .btn.accent style (components/bundle.css)"
+      },
+      {
+        "rule": "nested-cards",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-27T23:48:54.119Z",
+        "reason": "Agent: panels inside the hero window are a product screenshot mock of the app UI"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-27T23:48:54.235Z",
+        "reason": "Agent: window frame and title bar of the app mock; content is centered in a 40px bar, not flush"
+      }
+    ]
+  }
+}
