@@ -30,13 +30,10 @@
       <a href="#payday">Payday</a>
       <a href="#envelopes">Envelopes</a>
       <a href="#bills">Bills</a>
+      <a href="#phone">Phone</a>
       <a href="#principles">Principles</a>
     </nav>
     <div class="head-actions">
-      <div class="seg head-seg" role="group" aria-label="Theme">
-        <button type="button" class="active" data-set-theme="dark" aria-pressed="true">Dark</button>
-        <button type="button" data-set-theme="light" aria-pressed="false">Light</button>
-      </div>
       <a class="btn accent" href="https://github.com/CDJuaum/envelope-releases/releases/latest">Download</a>
     </div>
   </div>
@@ -48,7 +45,7 @@
   <div class="wrap">
     <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span>Windows desktop · Euro cash envelopes</p>
     <h1><span class="line"><span>Every euro,</span></span><span class="line"><span>in its <em>envelope.</em></span></span></h1>
-    <p class="lede">Centfold is a Windows budget for people who still carry euro notes. Split payday into envelopes, count it out in real notes, and keep what the screen says equal to what is in your wallet and your bank.</p>
+    <p class="lede">Centfold is a Windows budget for people who still carry euro notes. Split payday into your own envelopes, count it out in real notes, and keep what the screen says equal to what is in your wallet and your bank.</p>
     <div class="cta">
       <a class="btn accent big" href="https://github.com/CDJuaum/envelope-releases/releases/latest">Download for Windows</a>
       <a class="btn big" href="#payday">See how payday works</a>
@@ -56,7 +53,7 @@
   </div>
   <div class="wrap hero-stage">
     <div class="shot">
-      <div class="window" role="img" aria-label="Centfold's Allocate screen splitting €1,240.00 of income into Reserve, Savings, Flexible cash and Unallocated.">
+      <div class="window" role="img" aria-label="Centfold's Allocate screen splitting €1,240.00 of income into Bills, Holiday, Everyday cash and Unallocated.">
         <div class="window-bar"><i></i><i></i><i></i><span>Centfold</span></div>
         <div class="window-body">
           <div class="rail">
@@ -72,27 +69,27 @@
               <p class="page-title">Allocate this week's income</p>
             </div>
             <div class="field">
-              <span class="label">How much came in?</span>
+              <span class="label">Money received</span>
               <div class="input-wrap money-hero"><span class="prefix">€</span><span class="input">1,240.00</span></div>
             </div>
             <div class="panel">
               <div class="panel-head"><h2>Suggested split</h2><span class="chip info">Preview</span></div>
               <div class="env-stack"><i data-hue="deposit" style="flex-grow: 370"></i><i data-hue="main" style="flex-grow: 300"></i><i data-hue="extra" style="flex-grow: 440"></i><i class="un" data-hue="un" style="flex-grow: 130"></i></div>
-              <div class="env-legend"><span data-hue="deposit">Reserve €370.00</span><span data-hue="main">Savings €300.00</span><span data-hue="extra">Flexible cash €440.00</span><span data-hue="un">Unallocated €130.00</span></div>
+              <div class="env-legend"><span data-hue="deposit">Bills €370.00</span><span data-hue="main">Holiday €300.00</span><span data-hue="extra">Everyday cash €440.00</span><span data-hue="un">Unallocated €130.00</span></div>
             </div>
             <div class="pockets">
               <div class="pocket" data-hue="deposit">
-                <div class="pocket-head"><span class="pocket-name">Reserve</span><span class="pocket-share">29.8%</span></div>
+                <div class="pocket-head"><span class="pocket-name">Bills</span><span class="pocket-share">29.8%</span></div>
                 <p class="pocket-amt">€370.00</p>
                 <div class="deal"><span class="note n100"><b>€100</b>× 3</span><span class="note n50"><b>€50</b>× 1</span><span class="note n20"><b>€20</b>× 1</span></div>
               </div>
               <div class="pocket" data-hue="main">
-                <div class="pocket-head"><span class="pocket-name">Savings</span><span class="pocket-share">24.2%</span></div>
+                <div class="pocket-head"><span class="pocket-name">Holiday</span><span class="pocket-share">24.2%</span></div>
                 <p class="pocket-amt">€300.00</p>
                 <div class="deal"><span class="note n100"><b>€100</b>× 3</span></div>
               </div>
               <div class="pocket" data-hue="extra">
-                <div class="pocket-head"><span class="pocket-name">Flexible cash</span><span class="pocket-share">35.5%</span></div>
+                <div class="pocket-head"><span class="pocket-name">Everyday cash</span><span class="pocket-share">35.5%</span></div>
                 <p class="pocket-amt">€440.00</p>
                 <div class="deal"><span class="note n100"><b>€100</b>× 4</span><span class="note n20"><b>€20</b>× 2</span></div>
               </div>
@@ -105,7 +102,7 @@
       <div class="toast-card suggest">
         <span class="t-ic">€</span>
         <div>
-          <p class="t-title">Suggested: €130 to Flexible cash</p>
+          <p class="t-title">Suggested: €130 to Everyday cash</p>
           <p class="t-body">Unallocated since payday. Nothing moves until you confirm.</p>
         </div>
         <span class="btn small primary">Confirm allocation</span>
@@ -127,73 +124,54 @@
       <h2>Payday in four moves.</h2>
       <p class="sec-lede">From the moment money lands to the moment the notes sit in their envelopes.</p>
     </header>
-    <div class="steps-grid">
+    <div class="steps-grid" data-reveal>
       <ol class="steps">
-        <li class="step on">
-          <span class="step-n">01</span>
-          <h3>Record what came in</h3>
-          <p>Type the amount and where it landed: cash in hand or the bank. Centfold works in euros, to the cent.</p>
-        </li>
-        <li class="step">
-          <span class="step-n">02</span>
-          <h3>Read the suggestion</h3>
-          <p>Centfold proposes a split across your envelopes in notes you can actually hand over. It is only a preview.</p>
-        </li>
-        <li class="step">
-          <span class="step-n">03</span>
-          <h3>Confirm the allocation</h3>
-          <p>One button, named for exactly what it writes. Until you press it, nothing moves.</p>
-        </li>
-        <li class="step">
-          <span class="step-n">04</span>
-          <h3>Count it out</h3>
-          <p>See which notes go where: three €100s for Savings, four €100s and two €20s for Flexible cash.</p>
-        </li>
+        <li><button type="button" class="step on" data-step="0" aria-pressed="true"><span class="step-n">01</span><span class="step-t">Record what came in</span><span class="step-d">Enter the amount and where it arrived: cash in hand or the bank.</span><span class="step-bar"><i></i></span></button></li>
+        <li><button type="button" class="step" data-step="1" aria-pressed="false"><span class="step-n">02</span><span class="step-t">Read the suggestion</span><span class="step-d">Centfold splits it across your envelopes using your rules. Change any line; it is only a preview.</span><span class="step-bar"><i></i></span></button></li>
+        <li><button type="button" class="step" data-step="2" aria-pressed="false"><span class="step-n">03</span><span class="step-t">Confirm the allocation</span><span class="step-d">One button, named for what it writes. Nothing moves until you press it.</span><span class="step-bar"><i></i></span></button></li>
+        <li><button type="button" class="step" data-step="3" aria-pressed="false"><span class="step-n">04</span><span class="step-t">Count it out</span><span class="step-d">See which notes go in which envelope, then fill the real ones on your desk.</span><span class="step-bar"><i></i></span></button></li>
       </ol>
-      <div class="stage-wrap">
-        <div class="stage panel" data-active="0" aria-hidden="true">
-          <div class="layer" data-layer="0">
-            <p class="eyebrow">Income · 27 Nov</p>
-            <div class="field">
-              <span class="label">How much came in?</span>
-              <div class="input-wrap money-hero"><span class="prefix">€</span><span class="input">1,240.00</span></div>
-            </div>
-            <div class="field">
-              <span class="label">Where did you receive it?</span>
-              <div class="seg"><span class="seg-i active">Cash</span><span class="seg-i">Bank</span></div>
-            </div>
+      <div class="stage panel" data-active="0" aria-hidden="true">
+        <div class="layer" data-layer="0">
+          <p class="eyebrow">Income · 27 Nov</p>
+          <div class="field">
+            <span class="label">Money received</span>
+            <div class="input-wrap money-hero"><span class="prefix">€</span><span class="input">1,240.00</span></div>
           </div>
-          <div class="layer" data-layer="1">
-            <div class="panel-head"><h2>Suggested split</h2><span class="chip info">Preview</span></div>
-            <div class="env-stack"><i data-hue="deposit" style="flex-grow: 370"></i><i data-hue="main" style="flex-grow: 300"></i><i data-hue="extra" style="flex-grow: 440"></i><i class="un" data-hue="un" style="flex-grow: 130"></i></div>
-            <ul class="split">
-              <li data-hue="deposit"><i></i>Reserve<b>€370.00</b></li>
-              <li data-hue="main"><i></i>Savings<b>€300.00</b></li>
-              <li data-hue="extra"><i></i>Flexible cash<b>€440.00</b></li>
-              <li data-hue="un"><i class="un"></i>Unallocated<b>€130.00</b></li>
-            </ul>
-            <p class="hint">Suggestions are previews. Nothing moves until you confirm.</p>
+          <div class="field">
+            <span class="label">Received in</span>
+            <div class="seg"><span class="seg-i active">Cash</span><span class="seg-i">Bank</span></div>
           </div>
-          <div class="layer" data-layer="2">
-            <div class="confirm">
-              <span class="label">Moving into 3 envelopes</span>
-              <p class="amount-total">€1,110.00</p>
-              <span class="btn primary big">Confirm allocation</span>
-            </div>
-            <div class="toast-card success">
-              <span class="t-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>
-              <div>
-                <p class="t-title">Allocation confirmed</p>
-                <p class="t-body">€1,110.00 moved. €130.00 stays unallocated until you decide.</p>
-              </div>
+        </div>
+        <div class="layer" data-layer="1">
+          <div class="panel-head"><h2>Suggested split</h2><span class="chip info">Preview</span></div>
+          <div class="env-stack"><i data-hue="deposit" style="flex-grow: 370"></i><i data-hue="main" style="flex-grow: 300"></i><i data-hue="extra" style="flex-grow: 440"></i><i class="un" data-hue="un" style="flex-grow: 130"></i></div>
+          <ul class="split">
+            <li data-hue="deposit"><i></i>Bills<b>€370.00</b></li>
+            <li data-hue="main"><i></i>Holiday<b>€300.00</b></li>
+            <li data-hue="extra"><i></i>Everyday cash<b>€440.00</b></li>
+            <li data-hue="un"><i class="un"></i>Unallocated<b>€130.00</b></li>
+          </ul>
+        </div>
+        <div class="layer" data-layer="2">
+          <div class="confirm">
+            <span class="label">To envelopes</span>
+            <p class="amount-total">€1,110.00</p>
+            <span class="btn primary big">Confirm allocation</span>
+          </div>
+          <div class="toast-card success">
+            <span class="t-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>
+            <div>
+              <p class="t-title">Allocation confirmed</p>
+              <p class="t-body">€1,110.00 moved. €130.00 stays unallocated until you decide.</p>
             </div>
           </div>
-          <div class="layer" data-layer="3">
-            <span class="label">Count it out</span>
-            <div class="count-row" data-hue="deposit"><span class="cr-name">Reserve</span><div class="deal"><span class="note n100"><b>€100</b>× 3</span><span class="note n50"><b>€50</b>× 1</span><span class="note n20"><b>€20</b>× 1</span></div><b>€370.00</b></div>
-            <div class="count-row" data-hue="main"><span class="cr-name">Savings</span><div class="deal"><span class="note n100"><b>€100</b>× 3</span></div><b>€300.00</b></div>
-            <div class="count-row" data-hue="extra"><span class="cr-name">Flexible cash</span><div class="deal"><span class="note n100"><b>€100</b>× 4</span><span class="note n20"><b>€20</b>× 2</span></div><b>€440.00</b></div>
-          </div>
+        </div>
+        <div class="layer" data-layer="3">
+          <span class="label">Count it out</span>
+          <div class="count-row" data-hue="deposit"><span class="cr-name">Bills</span><div class="deal"><span class="note n100"><b>€100</b>× 3</span><span class="note n50"><b>€50</b>× 1</span><span class="note n20"><b>€20</b>× 1</span></div><b>€370.00</b></div>
+          <div class="count-row" data-hue="main"><span class="cr-name">Holiday</span><div class="deal"><span class="note n100"><b>€100</b>× 3</span></div><b>€300.00</b></div>
+          <div class="count-row" data-hue="extra"><span class="cr-name">Everyday cash</span><div class="deal"><span class="note n100"><b>€100</b>× 4</span><span class="note n20"><b>€20</b>× 2</span></div><b>€440.00</b></div>
         </div>
       </div>
     </div>
@@ -201,18 +179,25 @@
 </section>
 
 <section class="sec" id="envelopes">
-  <div class="wrap">
-    <header class="sec-head" data-reveal>
-      <p class="eyebrow">Envelopes</p>
-      <h2>Five places your money can be.</h2>
-      <p class="sec-lede">Each envelope owns one color, everywhere it appears: charts, chips and pockets. Always next to a word or a number.</p>
-    </header>
-    <div class="pockets five" data-reveal>
-      <div class="pocket" data-hue="deposit"><div class="pocket-head"><span class="pocket-name">Reserve</span></div><p class="pocket-amt">€370.00</p><p class="pocket-detail">Held back for what is coming.</p></div>
-      <div class="pocket" data-hue="main"><div class="pocket-head"><span class="pocket-name">Savings</span></div><p class="pocket-amt">€300.00</p><p class="pocket-detail">Grows in €100 steps.</p></div>
-      <div class="pocket" data-hue="extra"><div class="pocket-head"><span class="pocket-name">Flexible cash</span></div><p class="pocket-amt">€440.00</p><p class="pocket-detail">Day-to-day money for your wallet.</p></div>
-      <div class="pocket striped" data-hue="un"><div class="pocket-head"><span class="pocket-name">Unallocated</span></div><p class="pocket-amt">€130.00</p><p class="pocket-detail">Arrived, not assigned yet.</p></div>
-      <div class="pocket" data-hue="bank"><div class="pocket-head"><span class="pocket-name">Bank</span></div><p class="pocket-amt">€2,815.40</p><p class="pocket-detail">What sits in the account.</p></div>
+  <div class="wrap split-grid">
+    <div>
+      <header class="sec-head" data-reveal>
+        <p class="eyebrow">Envelopes</p>
+        <h2>Your envelopes, your rules.</h2>
+        <p class="sec-lede">Make as many as you need and decide what each one is for. Centfold suggests the split from your rules, never its own.</p>
+      </header>
+      <ul class="points" data-reveal>
+        <li><b>Any number, any name.</b> Add an envelope for rent, groceries or a trip. Rename or archive it whenever life changes.</li>
+        <li><b>A rule for each.</b> Keep a set amount on hand, budget a week of spending, save toward a goal, or take a share of payday.</li>
+        <li><b>One color each.</b> An envelope keeps its color in every chart and chip, always next to its name.</li>
+      </ul>
+    </div>
+    <div class="panel env-panel" data-reveal>
+      <div class="panel-head"><h2>Envelopes</h2><span class="btn small">+ Add envelope</span></div>
+      <div class="env-row" data-hue="deposit"><i></i><div><p class="env-name">Bills</p><p class="env-rule">Keep €650.00 for upcoming bills</p></div><span class="chip hue">Bills</span></div>
+      <div class="env-row" data-hue="extra"><i></i><div><p class="env-name">Everyday cash</p><p class="env-rule">€110.00 a week</p></div><span class="chip hue">Spending</span></div>
+      <div class="env-row" data-hue="main"><i></i><div><p class="env-name">Holiday</p><p class="env-rule">€300.00 a month toward €1,500.00</p></div><span class="chip hue">Savings</span></div>
+      <div class="env-row" data-hue="bank"><i></i><div><p class="env-name">Car repairs</p><p class="env-rule">10% of what comes in</p></div><span class="chip hue">Flexible</span></div>
     </div>
     <div class="notes-block" data-reveal>
       <div>
@@ -231,7 +216,7 @@
 </section>
 
 <section class="sec" id="bills">
-  <div class="wrap bills-grid">
+  <div class="wrap split-grid">
     <header class="sec-head" data-reveal>
       <p class="eyebrow">Bills</p>
       <h2>Bills you can see coming.</h2>
@@ -241,23 +226,67 @@
       <div class="panel-head"><h2>Upcoming bills</h2><span class="chip">Next 14 days</span></div>
       <div class="bill" data-hue="deposit">
         <span class="h-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"></path><path d="M9 8h6M9 12h6"></path></svg></span>
-        <div><p class="bill-name">Car payment</p><p class="bill-sub">30 Nov · from Reserve</p></div>
+        <div><p class="bill-name">Car payment</p><p class="bill-sub">30 Nov · from Bills</p></div>
         <b class="bill-amt">€210.00</b>
         <span class="chip warn"><span class="dot"></span>Due in 3 days</span>
       </div>
       <div class="bill" data-hue="deposit">
         <span class="h-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"></path><path d="M9 8h6M9 12h6"></path></svg></span>
-        <div><p class="bill-name">Rent</p><p class="bill-sub">1 Dec · from Reserve</p></div>
+        <div><p class="bill-name">Rent</p><p class="bill-sub">1 Dec · from Bills</p></div>
         <b class="bill-amt">€650.00</b>
         <span class="chip ok"><span class="dot"></span>Funded</span>
       </div>
       <div class="bill" data-hue="extra">
         <span class="h-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"></path><path d="M9 8h6M9 12h6"></path></svg></span>
-        <div><p class="bill-name">Phone</p><p class="bill-sub">12 Dec · from Flexible cash</p></div>
+        <div><p class="bill-name">Phone</p><p class="bill-sub">12 Dec · from Everyday cash</p></div>
         <b class="bill-amt">€25.00</b>
         <span class="chip bad"><span class="dot"></span>Short €8.60</span>
       </div>
-      <p class="alert"><span class="chip bad">Heads up</span>Flexible cash would go below €0 on 12 Dec.</p>
+      <p class="alert"><span class="chip bad">Heads up</span>Everyday cash would go below €0 on 12 Dec.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="phone">
+  <div class="wrap split-grid phone-grid">
+    <div class="phone-stage" data-reveal aria-hidden="true">
+      <div class="phone">
+        <div class="phone-notice">
+          <span class="h-ic" data-hue="extra"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="2.5"></rect><path d="M3 10h18M15 15h3"></path></svg></span>
+          <div><p class="pn-title">Wallet payment</p><p class="pn-body">€12.40 at the market</p></div>
+          <span class="pn-time">now</span>
+        </div>
+        <div class="phone-sheet">
+          <span class="sheet-grip"></span>
+          <p class="sheet-title">Recorded spending</p>
+          <div class="field">
+            <span class="label">Amount in euro</span>
+            <div class="input-wrap"><span class="prefix">€</span><span class="input">12.40</span></div>
+          </div>
+          <div class="field">
+            <span class="label">Paid from</span>
+            <div class="sheet-chips"><span class="chip hue" data-hue="extra">Everyday cash</span><span class="chip">Bills</span></div>
+          </div>
+          <div class="field">
+            <span class="label">Category</span>
+            <div class="sheet-chips"><span class="chip info">Groceries</span><span class="chip">Transport</span><span class="chip">Eating out</span></div>
+          </div>
+          <span class="btn primary sheet-btn">Record spending</span>
+          <p class="sheet-status"><span class="dot"></span>Waiting for your PC</p>
+        </div>
+      </div>
+    </div>
+    <div>
+      <header class="sec-head" data-reveal>
+        <p class="eyebrow">Android companion <span class="chip">100% optional</span></p>
+        <h2>Log it from your phone. Or don't.</h2>
+        <p class="sec-lede">Centfold is complete on your PC. If you want, the Android companion lets you note spending the moment it happens.</p>
+      </header>
+      <ul class="points" data-reveal>
+        <li><b>Record spending on the go.</b> Amount, envelope, category and a note. It waits for your PC and lands in your history there.</li>
+        <li><b>Wallet payments, caught for you.</b> Pay with your phone and the companion reads the Wallet notification, then sends it to your PC to confirm.</li>
+        <li><b>Skip it and nothing changes.</b> Your ledger and balances stay on your PC either way.</li>
+      </ul>
     </div>
   </div>
 </section>
@@ -270,7 +299,7 @@
     </header>
     <div class="principles">
       <article class="panel card" data-reveal>
-        <div class="card-demo"><span class="chip info">Suggested: €130 to Flexible cash</span><span class="btn small primary">Confirm allocation</span></div>
+        <div class="card-demo"><span class="chip info">Suggested: €130 to Everyday cash</span><span class="btn small primary">Confirm allocation</span></div>
         <h3 class="h3">Suggest, never act.</h3>
         <p class="muted">Centfold proposes; you decide. Every confirming button names the write it makes.</p>
       </article>
@@ -282,20 +311,8 @@
       <article class="panel card" data-reveal>
         <div class="card-demo deal"><span class="note n100"><b>€100</b>× 4</span><span class="note n20"><b>€20</b>× 2</span></div>
         <h3 class="h3">Counted the way you count.</h3>
-        <p class="muted">Suggestions come in whole notes: €10 steps for spending, €100 steps for savings.</p>
+        <p class="muted">Suggestions are shaped around the notes you actually carry, so you can count them straight out.</p>
       </article>
-    </div>
-  </div>
-</section>
-
-<section class="sec theme-sec" id="theme">
-  <div class="wrap center" data-reveal>
-    <p class="eyebrow">Themes</p>
-    <h2 class="big">Vault by night. Paper by day.</h2>
-    <p class="sec-lede center">Dark is home: deep ink with one brass accent. Light mirrors it, value for value. Pick one and this page follows.</p>
-    <div class="seg big-seg" role="group" aria-label="Theme">
-      <button type="button" class="active" data-set-theme="dark" aria-pressed="true">Dark (Vault)</button>
-      <button type="button" data-set-theme="light" aria-pressed="false">Light</button>
     </div>
   </div>
 </section>
@@ -305,7 +322,7 @@
     <h2 class="big">Put every euro somewhere.</h2>
     <p class="sec-lede center">Your budget stays on your PC: no account, no cloud sync, automatic backups. Suggestions are previews; nothing moves until you confirm.</p>
     <div class="cta"><a class="btn accent big" href="https://github.com/CDJuaum/envelope-releases/releases/latest">Download for Windows</a></div>
-    <p class="hint">v1.18.0 · Windows x64 installer. The optional Android companion, which forwards Wallet payments to the desktop, is on the same release page.</p>
+    <p class="hint">Windows x64 installer. The optional Android companion is on the same release page.</p>
   </div>
 </section>
 </main>
@@ -317,6 +334,10 @@
       <span>Centfold</span>
     </span>
     <span>Budget in euros, counted in notes.</span>
+    <div class="seg" role="group" aria-label="Theme">
+      <button type="button" class="active" data-set-theme="dark" aria-pressed="true">Dark</button>
+      <button type="button" data-set-theme="light" aria-pressed="false">Light</button>
+    </div>
     <span>© 2026 Centfold</span>
   </div>
 </footer>

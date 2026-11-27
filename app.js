@@ -23,6 +23,21 @@ const io = new IntersectionObserver((entries) => entries.forEach((e) => {
 }), { threshold: 0.15 });
 document.querySelectorAll('[data-reveal]').forEach((el) => io.observe(el));
 
+// payday: click a step, or let the progress bar advance it (CSS pauses it on hover, focus or off-screen)
+const steps = [...document.querySelectorAll('.step')];
+const stage = document.querySelector('.stage');
+const payday = document.querySelector('.steps-grid');
+function show(i) {
+  steps.forEach((s, j) => { s.classList.toggle('on', i === j); s.setAttribute('aria-pressed', i === j); });
+  stage.dataset.active = i;
+}
+steps.forEach((s, i) => {
+  s.addEventListener('click', () => show(i));
+  s.querySelector('.step-bar i').addEventListener('animationend', () => show((i + 1) % steps.length));
+});
+payday.classList.add('paused');
+new IntersectionObserver(([e]) => payday.classList.toggle('paused', !e.isIntersecting), { threshold: 0.4 }).observe(payday);
+
 // statement: split into words that light up as it scrolls past
 const scrub = document.querySelector('[data-scrub]');
 const words = [];
@@ -46,30 +61,17 @@ if (motion && scrub) {
 
 const head = document.querySelector('.site-head');
 const shot = document.querySelector('.shot');
-const steps = document.querySelector('.steps');
-const stepEls = [...document.querySelectorAll('.step')];
-const stage = document.querySelector('.stage');
 
 function update() {
   const y = scrollY, vh = innerHeight;
   const max = root.scrollHeight - vh;
   head.style.setProperty('--p', max > 0 ? y / max : 0);
   head.classList.toggle('scrolled', y > 8);
-
-  // payday: the step nearest the middle of the screen drives the stage
-  let active = 0;
-  stepEls.forEach((s, i) => { if (s.getBoundingClientRect().top < vh * 0.55) active = i; });
-  stepEls.forEach((s, i) => s.classList.toggle('on', i === active));
-  stage.dataset.active = active;
-
   if (!motion) return;
-  const r = steps.getBoundingClientRect();
-  steps.style.setProperty('--sp', clamp((vh * 0.55 - r.top) / r.height));
   shot.style.setProperty('--t', clamp(y / (vh * 0.6)));
   if (words.length) {
     const b = scrub.getBoundingClientRect();
-    const p = clamp((vh * 0.85 - b.top) / (b.height + vh * 0.3));
-    const n = Math.round(p * words.length);
+    const n = Math.round(clamp((vh * 0.85 - b.top) / (b.height + vh * 0.3)) * words.length);
     words.forEach((w, i) => w.classList.toggle('on', i < n));
   }
 }
