@@ -12,4 +12,5 @@ python -m http.server 5173
 Colors, type and components follow the Centfold design system (Vault theme, dark default, light mirror).
 Motion respects `prefers-reduced-motion`.
 
-TODO: real download link, platforms and version in the `#download` section; swap the placeholder mark for the real Centfold logo.
+Download buttons point to the latest release on `CDJuaum/envelope-releases`. The version shown in the `#download` section (v1.18.0) is typed by hand: update it on each release.
+`centfold.svg` is copied from the app repo (`apps/desktop/app-icon/centfold.svg`).

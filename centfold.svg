@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Centfold folded C mark</title>
+  <defs>
+    <linearGradient id="back" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#03634d"/>
+      <stop offset="1" stop-color="#037f65"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="1" x2=".5" y2="0">
+      <stop stop-color="#a8ebc9"/>
+      <stop offset=".8" stop-color="#e5f4ee"/>
+    </linearGradient>
+    <linearGradient id="wallet" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#036f59"/>
+      <stop offset="1" stop-color="#037f65"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#2bce87"/>
+      <stop offset="1" stop-color="#18b97a"/>
+    </linearGradient>
+  </defs>
+  <rect id="icon-tile" width="512" height="512" rx="112" fill="#fafafa"/>
+  <g transform="translate(-130 -45) scale(.62)">
+    <!-- The two folded sheets rise behind the open wallet. -->
+    <path d="M381 483v-39c0-45 25-81 65-104L719 198c26-14 56 4 56 33v53L449 483z" fill="url(#back)"/>
+    <path d="M381 488v-23c0-42 25-69 65-89L767 255c25-10 49 9 49 35v93L449 488z" fill="url(#paper)"/>
+    <!-- Open C silhouette, with a continuous green front fold. -->
+    <path d="M381 482c0-38 25-65 62-74l331-66c48-10 90 26 90 74v36c0 10-6 16-16 16H613c-41 0-73 32-73 73v39c0 38 32 66 73 66l235-3c10 0 16 6 16 16 0 66-49 120-110 120H532c-84 0-151-63-151-141z" fill="url(#wallet)"/>
+    <path d="M381 482c0-38 25-65 62-74l331-66c48-10 90 26 90 74v36c0 10-6 16-16 16H613c-16 0-27 3-40 10L433 557c-32 18-52 49-52 81z" fill="url(#fold)"/>
+  </g>
+</svg>
