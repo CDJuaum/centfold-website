@@ -38,6 +38,22 @@ steps.forEach((s, i) => {
 payday.classList.add('paused');
 new IntersectionObserver(([e]) => payday.classList.toggle('paused', !e.isIntersecting), { threshold: 0.4 }).observe(payday);
 
+// while payday is pinned, scrolling moves through the steps; it only steps when the scroll crosses into a new step,
+// so the timer can still advance in between
+const track = document.querySelector('.pin-track');
+let scrollStep = -1;
+function syncPayday() {
+  const room = track.offsetHeight - payday.offsetHeight;
+  if (room < 100) return; // not pinned: phone width or reduced motion
+  const p = clamp((payday.getBoundingClientRect().top - track.getBoundingClientRect().top) / room);
+  const i = Math.min(steps.length - 1, Math.floor(p * steps.length));
+  if (i !== scrollStep) { scrollStep = i; show(i); }
+}
+
+// nav: underline the section in view
+const navLinks = [...document.querySelectorAll('.site-nav a')];
+const navTargets = navLinks.map((a) => document.querySelector(a.getAttribute('href')));
+
 // statement: split into words that light up as it scrolls past
 const scrub = document.querySelector('[data-scrub]');
 const words = [];
@@ -67,6 +83,10 @@ function update() {
   const max = root.scrollHeight - vh;
   head.style.setProperty('--p', max > 0 ? y / max : 0);
   head.classList.toggle('scrolled', y > 8);
+  let cur = -1;
+  navTargets.forEach((t, i) => { if (t.getBoundingClientRect().top < vh * 0.4) cur = i; });
+  navLinks.forEach((a, i) => a.classList.toggle('active', i === cur));
+  syncPayday();
   if (!motion) return;
   shot.style.setProperty('--t', clamp(y / (vh * 0.6)));
   if (words.length) {

@@ -50,6 +50,15 @@
         ],
         "createdAt": "2026-11-27T23:48:54.235Z",
         "reason": "Agent: window frame and title bar of the app mock; content is centered in a 40px bar, not flush"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "privacy.html"
+        ],
+        "createdAt": "2026-11-28T00:05:16.179Z",
+        "reason": "Agent: brass shadow is the Centfold design system's .btn.accent style (components/bundle.css)"
       }
     ]
   }

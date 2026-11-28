@@ -62,8 +62,10 @@ button { font: inherit; color: inherit; }
 a.btn:hover { border-color: var(--line-strong); background: var(--surface-3); }
 .btn:active { transform: scale(0.97); }
 .btn.primary { background: var(--primary); color: var(--on-primary); border-color: transparent; box-shadow: 0 6px 18px -8px color-mix(in srgb, var(--primary) 50%, transparent), inset 0 1px 0 rgb(255 255 255 / 0.35); }
-.btn.accent { background: linear-gradient(180deg, var(--accent), var(--accent-2)); color: #18120a; border-color: transparent; box-shadow: 0 8px 22px -10px var(--accent), inset 0 1px 0 rgb(255 255 255 / 0.35); }
-a.btn.accent:hover { background: linear-gradient(180deg, var(--accent), var(--accent-2)); filter: brightness(1.06); }
+.btn.accent { background: var(--accent-2) linear-gradient(180deg, var(--accent), var(--accent-2)); color: #18120a; border-color: transparent; box-shadow: 0 8px 22px -10px var(--accent), inset 0 1px 0 rgb(255 255 255 / 0.35); }
+a.btn.accent:hover { background: var(--accent-2) linear-gradient(180deg, var(--accent), var(--accent-2)); filter: brightness(1.06); }
+.btn.ghost { background: transparent; border-color: transparent; color: var(--muted); }
+a.btn.ghost:hover { color: var(--text); background: var(--surface-2); }
 .btn.small { padding: 4px 10px; min-height: 30px; font-size: 13px; border-radius: var(--r-sm); gap: 6px; }
 .btn.big { padding: 12px 24px; min-height: 48px; font-size: 15.5px; border-radius: 14px; }
 
@@ -128,8 +130,10 @@ a.btn.accent:hover { background: linear-gradient(180deg, var(--accent), var(--ac
 .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 650; font-size: 17px; letter-spacing: -0.02em; color: var(--text); text-decoration: none; }
 .brand svg { color: var(--accent); }
 .site-nav { display: flex; gap: 24px; }
-.site-nav a { color: var(--muted); text-decoration: none; font-size: 14px; padding: 10px 0; transition: color 0.15s; }
-.site-nav a:hover { color: var(--text); }
+.site-nav a { position: relative; color: var(--muted); text-decoration: none; font-size: 14px; padding: 10px 0; transition: color 0.15s; }
+.site-nav a::after { content: ''; position: absolute; left: 0; right: 0; bottom: 4px; height: 2px; border-radius: 2px; background: var(--accent); transform: scaleX(0); transform-origin: 0 50%; transition: transform 0.45s var(--ease); }
+.site-nav a:hover, .site-nav a.active { color: var(--text); }
+.site-nav a.active::after { transform: scaleX(1); }
 .head-actions { margin-left: auto; display: flex; align-items: center; gap: 12px; }
 .progress { position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: var(--accent); transform: scaleX(var(--p, 0)); transform-origin: 0 50%; }
 
@@ -248,6 +252,22 @@ a.btn.accent:hover { background: linear-gradient(180deg, var(--accent), var(--ac
 .site-foot { padding: 28px 0; border-top: 1px solid var(--line-soft); color: var(--muted); font-size: 13px; }
 .foot-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
 .small-brand { font-size: 15px; }
+.foot-meta { display: inline-flex; align-items: center; gap: 18px; }
+.foot-link { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--line-strong); }
+.foot-link:hover { color: var(--text); text-decoration-color: currentColor; }
+
+/* privacy page */
+.doc { max-width: 720px; padding: 80px 0 120px; }
+.doc h1 { margin-top: 14px; font-size: clamp(36px, 5vw, 56px); line-height: 1.04; font-weight: 650; letter-spacing: -0.04em; }
+.doc .updated { margin-top: 12px; color: var(--muted); }
+.doc h2 { margin-top: 48px; font-size: 22px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.3; }
+.doc h3 { margin-top: 24px; font-size: 16px; font-weight: 600; }
+.doc p, .doc ul { margin-top: 12px; color: var(--muted); font-size: 15.5px; line-height: 1.65; }
+.doc ul { padding-left: 20px; list-style: disc; }
+.doc li + li { margin-top: 6px; }
+.doc strong { color: var(--text); font-weight: 600; }
+.doc .summary { margin-top: 32px; }
+.doc .summary p { margin: 0; color: var(--text); }
 
 @media (max-width: 900px) {
   .steps-grid, .split-grid { grid-template-columns: 1fr; gap: 40px; }
@@ -290,6 +310,14 @@ a.btn.accent:hover { background: linear-gradient(180deg, var(--accent), var(--ac
 .motion [data-reveal].in { opacity: 1; transform: none; }
 .motion .principles [data-reveal]:nth-child(2) { transition-delay: 0.09s; }
 .motion .principles [data-reveal]:nth-child(3) { transition-delay: 0.18s; }
+html.motion { scroll-behavior: smooth; }
+/* payday pins while the page scrolls through it; each third of the extra room is one step */
+.motion .pin-track::after { content: ''; display: block; height: 120vh; }
+.motion .pin-track .steps-grid { position: sticky; top: max(88px, calc(50vh - 240px)); }
+@media (max-width: 900px) {
+  .motion .pin-track::after { display: none; }
+  .motion .pin-track .steps-grid { position: static; }
+}
 @keyframes step-progress { from { transform: scaleX(0); } }
 @keyframes blink { 50% { opacity: 0.35; } }
 .motion .step.on .step-bar i { display: block; animation: step-progress 6s linear both; }

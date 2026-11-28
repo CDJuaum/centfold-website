@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Centfold</title>
+<meta name="description" content="What the Centfold website, desktop app and optional Android companion do with your data.">
+<meta name="theme-color" content="#080b10">
+<script>
+  try { const t = localStorage.getItem('centfold-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Geist+Mono:wght@100..900&display=swap">
+<link rel="icon" href="centfold.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="site">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head scrolled">
+  <div class="wrap head-row">
+    <a class="brand" href="index.html">
+      <img src="centfold.svg" width="28" height="28" alt="">
+      <span>Centfold</span>
+    </a>
+    <div class="head-actions">
+      <a class="btn ghost" href="index.html">Back to the site</a>
+      <a class="btn accent" href="https://github.com/CDJuaum/envelope-releases/releases/latest">Download</a>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap doc">
+  <p class="eyebrow">Privacy</p>
+  <h1>Privacy policy</h1>
+  <p class="updated">Last updated 28 November 2026</p>
+
+  <div class="panel summary">
+    <p>Centfold has no accounts, no ads and no analytics. Your budget lives on your PC. This website sets no cookies.</p>
+  </div>
+
+  <h2>This website</h2>
+  <ul>
+    <li><strong>No cookies, no tracking.</strong> We do not use analytics, ad networks or tracking pixels.</li>
+    <li><strong>Theme choice.</strong> If you pick Dark or Light, the choice is saved in your browser's local storage. It never leaves your device.</li>
+    <li><strong>Fonts.</strong> The Geist fonts load from Google Fonts, so your browser sends your IP address to Google when the page opens. See <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</li>
+    <li><strong>Hosting.</strong> The server that hosts this site may keep standard access logs (IP address, time, page requested) for security and reliability.</li>
+    <li><strong>Downloads.</strong> Download links go to GitHub, where <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a> applies.</li>
+  </ul>
+
+  <h2>The desktop app</h2>
+  <ul>
+    <li><strong>Everything stays on your PC.</strong> Envelopes, balances, history and settings are stored in a local database on your computer, with automatic local backups. There is no Centfold account and no cloud sync.</li>
+    <li><strong>Updates.</strong> The app checks GitHub for new signed releases. That request reveals your IP address to GitHub, nothing about your budget.</li>
+  </ul>
+
+  <h2>The Android companion (optional)</h2>
+  <p>You only need this if you install it and pair it with your PC. Without it, nothing below applies.</p>
+  <h3>What it reads</h3>
+  <ul>
+    <li>With your permission, it reads payment notifications from Google Wallet to note what you paid. It acts only on payment notifications.</li>
+    <li>Anything you record by hand: amount, envelope, category, date and a note.</li>
+  </ul>
+  <h3>What passes through the inbox</h3>
+  <p>The phone and your PC never connect directly. The phone drops entries into a small inbox server, and your PC collects them.</p>
+  <ul>
+    <li><strong>Payments:</strong> amount, merchant, category and time. Held until your PC imports them; deleted 7 days after your PC confirms it has them.</li>
+    <li><strong>Your envelope list:</strong> names, colors and categories, so the phone can offer them. No balances.</li>
+    <li><strong>Balances on the phone</strong> (off by default): if you turn this on, one encrypted snapshot is stored. The key lives only on your PC and phone, so the inbox cannot read it. It is deleted when you turn the setting off.</li>
+    <li><strong>Income and money moves recorded on the phone</strong> are sent encrypted. The inbox only sees IDs, timestamps and routing details, not amounts, notes or accounts.</li>
+  </ul>
+  <h3>Pairing</h3>
+  <ul>
+    <li>Pairing can use GitHub sign-in. Centfold asks for no permissions, no email and no repository access; the sign-in only confirms it is the same account you linked on your PC.</li>
+    <li>You can run your own inbox instead and pair with a QR code.</li>
+  </ul>
+  <h3>On the phone</h3>
+  <ul>
+    <li>Sent entries stay on the phone for 35 days so the Activity screen can list them.</li>
+    <li>If automatic updates are on, the phone checks GitHub for new signed releases every six hours.</li>
+  </ul>
+
+  <h2>Your choices and rights</h2>
+  <p>Data on your PC and phone is yours: delete it by removing the app or its data. To unpair a phone, use Settings › Phone companion on your PC. For anything held in the inbox, including access or deletion requests under the GDPR, contact <strong>[contact email]</strong>.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted here with a new date.</p>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-row">
+    <span class="brand small-brand">
+      <img src="centfold.svg" width="22" height="22" alt="">
+      <span>Centfold</span>
+    </span>
+    <span>Budget in euros, counted in notes.</span>
+    <span class="foot-meta"><a class="foot-link" href="index.html">Home</a><span>© 2026 Centfold</span></span>
+  </div>
+</footer>
+</div>
+</body>
+</html>
