@@ -59,6 +59,15 @@
         ],
         "createdAt": "2026-11-28T00:05:16.179Z",
         "reason": "Agent: brass shadow is the Centfold design system's .btn.accent style (components/bundle.css)"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "privacy.html"
+        ],
+        "createdAt": "2026-11-28T00:06:28.240Z",
+        "reason": "Agent: rules come from shared styles.css (design system Pocket component bar), already accepted there; privacy.html has no pockets"
       }
     ]
   }
