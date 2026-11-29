@@ -34,10 +34,10 @@
 <main id="main" class="wrap doc">
   <p class="eyebrow">Privacy</p>
   <h1>Privacy policy</h1>
-  <p class="updated">Last updated 28 November 2026</p>
+  <p class="updated">Last updated 29 November 2026</p>
 
   <div class="panel summary">
-    <p>Centfold has no accounts, no ads and no analytics. Your budget lives on your PC. This website sets no cookies.</p>
+    <p>Centfold has no ads or analytics. Your desktop ledger is stored on your PC. The optional phone companion can use GitHub sign-in for pairing. This website sets no cookies.</p>
   </div>
 
   <h2>This website</h2>
@@ -51,15 +51,16 @@
 
   <h2>The desktop app</h2>
   <ul>
-    <li><strong>Everything stays on your PC.</strong> Envelopes, balances, history and settings are stored in a local database on your computer, with automatic local backups. There is no Centfold account and no cloud sync.</li>
+    <li><strong>Your desktop ledger stays on your PC.</strong> Envelopes, balances, history and settings are stored in a local database on your computer, with automatic local backups. No account is needed to use the desktop budget. Optional phone pairing and balance sharing are described below.</li>
     <li><strong>Updates.</strong> The app checks GitHub for new signed releases. That request reveals your IP address to GitHub, nothing about your budget.</li>
+    <li><strong>Live bank connections:</strong> upgrading to version 1.19.0 removes the former provider credentials and unconfirmed feed from the active encrypted database, without removing recorded transactions. Older encrypted backups may still contain the credentials. Revoke any outstanding consent with the former provider or bank directly.</li>
   </ul>
 
   <h2>The Android companion (optional)</h2>
-  <p>You only need this if you install it and pair it with your PC. Without it, nothing below applies.</p>
+  <p>The companion is optional. Local recording and notification training can be used on the phone; synchronization requires pairing with your PC.</p>
   <h3>What it reads</h3>
   <ul>
-    <li>With your permission, it reads payment notifications from Google Wallet to note what you paid. It acts only on payment notifications.</li>
+    <li>With your permission, it reads Google Wallet payment notifications and supported bank alerts. In version 1.19.0 or later, you can also opt in to teach notification formats from apps you select. The rules feature is off by default. It can retain notification titles and text as local training examples; filters exclude recognized security alerts and unsupported currencies, but cannot identify every sensitive message.</li>
     <li>Anything you record by hand: amount, envelope, category, date and a note.</li>
   </ul>
   <h3>What passes through the inbox</h3>
@@ -69,6 +70,7 @@
     <li><strong>Your envelope list:</strong> names, colors and categories, so the phone can offer them. No balances.</li>
     <li><strong>Balances on the phone</strong> (off by default): if you turn this on, one encrypted snapshot is stored. The key lives only on your PC and phone, so the inbox cannot read it. It is deleted when you turn the setting off.</li>
     <li><strong>Income and money moves recorded on the phone</strong> are sent encrypted. The inbox only sees IDs, timestamps and routing details, not amounts, notes or accounts.</li>
+    <li><strong>Private bank alerts and notification-rule proposals:</strong> extracted transaction details are sent as authenticated ciphertext, not raw notification text. Custom proposals require review on the phone before sending, then confirmation on the desktop before recording. The inbox sees identifiers, timestamps and routing information, not the encrypted transaction details.</li>
   </ul>
   <h3>Pairing</h3>
   <ul>
@@ -77,7 +79,8 @@
   </ul>
   <h3>On the phone</h3>
   <ul>
-    <li>Sent entries stay on the phone for 35 days so the Activity screen can list them.</li>
+    <li>Sent payment entries stay on the phone for 35 days so the Activity screen can list them.</li>
+    <li>In version 1.19.0 or later, optional notification rules and up to 80 training examples are stored on the phone, encrypted with Android Keystore protection. Examples older than 14 days are pruned when the history is next accessed or updated. Turn collection off, clear the history, or remove a selected app in notification-rule settings. A new pairing clears the previous rules and samples. Raw notification text is not uploaded.</li>
     <li>If automatic updates are on, the phone checks GitHub for new signed releases every six hours.</li>
   </ul>
 
